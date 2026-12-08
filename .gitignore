@@ -1,0 +1,7 @@
+.DS_Store
+build/
+dist/
+lock
+lock-simple
+lock-simple.swift
+settings-preview.png
